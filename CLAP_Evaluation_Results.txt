@@ -1,0 +1,23 @@
+
+CLAP AUDIO CLASSIFICATION - EVALUATION REPORT
+
+Dataset: ESC-50
+Total Sound Categories: 50
+Total Tested Audio Files: 500
+Model: laion/clap-htsat-unfused
+
+Evaluation Results:
+
+Top-1 Correct Predictions: 248
+Top-3 Correct Predictions: 349
+
+Top-1 Accuracy: 49.6%
+Top-3 Accuracy: 69.8%
+
+Conclusion:
+
+The pretrained CLAP model was evaluated on 500 audio samples from the ESC-50 dataset.
+
+The model achieved 49.6% Top-1 accuracy and 69.8% Top-3 accuracy.
+
+The results show that the model can recognize different environmental sounds, but some sounds are still difficult to classify correctly.
